@@ -68,6 +68,16 @@ When the app starts, it checks for the YOLOv8n weights in `models/`. If the file
 
 Press `Q` in the video window to exit.
 
+## Browser Preview
+
+To view the project in a browser, run the Streamlit entry point:
+
+```bash
+streamlit run browser_app.py
+```
+
+The browser preview lets you upload a local traffic video or open the demo video fallback. If the full ML stack is not installed, the page still loads and shows a preview panel instead of crashing.
+
 ## Configuration
 
 The main runtime settings are defined near the top of `app.py`:
